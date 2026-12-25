@@ -1,0 +1,28 @@
+model,file,true_label,score_complete,score_unacceptable,winner_prompt,text_prediction,text_correct
+siglip,201_p1_r2_c1.png,correct,-0.008302235,-0.00040230475,"an unacceptable, incomplete conductor crimp",faulty,False
+siglip,201_p1_r2_c2.png,correct,-0.004409399,0.010882744,"an unacceptable, incomplete conductor crimp",faulty,False
+siglip,201_p1_r3_c1.png,correct,-0.0070598833,0.008023055,"an unacceptable, incomplete conductor crimp",faulty,False
+siglip,201_p1_r3_c2.png,faulty,-0.0011893781,0.031384755,"an unacceptable, incomplete conductor crimp",faulty,True
+siglip,201_p3_r1_c2.png,faulty,-0.016892001,-0.0049241716,"an unacceptable, incomplete conductor crimp",faulty,True
+siglip,201_p3_r2_c1.png,faulty,0.0021118326,0.00014090165,a complete conductor crimp,correct,False
+siglip,201_p3_r2_c2.png,faulty,-0.021507291,0.014371313,"an unacceptable, incomplete conductor crimp",faulty,True
+siglip,201_p3_r3_c1.png,faulty,-0.007382434,0.012890549,"an unacceptable, incomplete conductor crimp",faulty,True
+siglip,201_p3_r3_c2.png,faulty,-0.016686084,0.019646414,"an unacceptable, incomplete conductor crimp",faulty,True
+siglip,201_p4_r1_c1.png,faulty,-0.023684142,0.0137285255,"an unacceptable, incomplete conductor crimp",faulty,True
+siglip,201_p4_r1_c2.png,faulty,-0.033760577,0.008853838,"an unacceptable, incomplete conductor crimp",faulty,True
+siglip,201_p4_r2_c2.png,faulty,-0.014582535,0.010084037,"an unacceptable, incomplete conductor crimp",faulty,True
+siglip,201_p4_r3_c1.png,faulty,-0.002203656,0.0063646478,"an unacceptable, incomplete conductor crimp",faulty,True
+siglip,201_p4_r3_c2.png,faulty,-0.016739585,0.022846952,"an unacceptable, incomplete conductor crimp",faulty,True
+siglip,201_p2_r1_c1.png,correct,-0.010689406,0.010257827,"an unacceptable, incomplete conductor crimp",faulty,False
+siglip,201_p2_r1_c2.png,correct,-0.01393275,0.011674966,"an unacceptable, incomplete conductor crimp",faulty,False
+siglip,201_p2_r2_c1.png,correct,0.011098217,0.018294778,"an unacceptable, incomplete conductor crimp",faulty,False
+siglip,201_p2_r3_c1.png,correct,-0.018756732,0.01072778,"an unacceptable, incomplete conductor crimp",faulty,False
+siglip,201_p2_r3_c2.png,faulty,-0.020210112,0.0148384785,"an unacceptable, incomplete conductor crimp",faulty,True
+siglip,201_p5_r1_c1.png,faulty,-0.018375328,0.004794842,"an unacceptable, incomplete conductor crimp",faulty,True
+siglip,201_p5_r1_c2.png,faulty,-0.010661923,0.013661772,"an unacceptable, incomplete conductor crimp",faulty,True
+siglip,201_p5_r2_c1.png,faulty,-0.022897147,0.011684915,"an unacceptable, incomplete conductor crimp",faulty,True
+siglip,201_p5_r3_c1.png,faulty,-0.0049705664,-0.0035607293,"an unacceptable, incomplete conductor crimp",faulty,True
+siglip,201_p5_r3_c2.png,faulty,0.005464386,0.013850111,"an unacceptable, incomplete conductor crimp",faulty,True
+siglip,201_p6_r1_c1.png,faulty,-0.014726184,0.013635617,"an unacceptable, incomplete conductor crimp",faulty,True
+siglip,201_p6_r1_c2.png,faulty,-0.0063892147,0.00025484897,"an unacceptable, incomplete conductor crimp",faulty,True
+siglip,205_p1_r2_c1.png,correct,-0.026526969,0.005314266,"an unacceptable, incomplete conductor crimp",faulty,False

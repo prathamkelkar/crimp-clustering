@@ -1,0 +1,36 @@
+file,source_section,printed_page,row_band,col,figure_title,label,include_in_clustering,nasa_clause,annotations_arrows_symbols,crop_px_300dpi
+201_p1_intro.png,2.01,1,intro,1,Intro - crimped terminations collage,,no,,"multiple terminals, no arrows",x217-846 y246-830 size 629x584
+201_p1_r2_c1.png,2.01,1,2,1,CRIMP LOCATIONS (ALL CRIMP TYPES),correct,yes,,black 'NO' arrows at both ends pointing inward; dashed red line marking correct indent zone,x217-846 y892-1176 size 629x284
+201_p1_r2_c2.png,2.01,1,2,2,MAXIMUM INSULATION CLEARANCE (ALL CRIMP TYPES),correct,yes,"NASA-STD-8739.4 [10.1.7.b.2], [19.6.2.c.9]",dimension arrows at top: 0.75 mm (0.030 in.) and 1.25 mm (0.050 in.),x862-1491 y892-1176 size 629x284
+201_p1_r3_c1.png,2.01,1,3,1,MINIMUM INSULATION CLEARANCE (ALL CRIMP TYPES),correct,yes,"NASA-STD-8739.4 [10.1.7.b.1], [19.6.2.c.9]",dimension arrows at top: 0.25 mm (0.010 in.),x217-846 y1536-1820 size 629x284
+201_p1_r3_c2.png,2.01,1,3,2,SOLDER-TINNED STRANDED WIRE / SOLID WIRE,faulty,yes,NASA-STD-8739.4 [4.3.4],large red prohibition symbol (circle with diagonal slash) over the wires; no other arrows,x862-1491 y1536-1820 size 629x284
+201_p3_r1_c1.png,2.01,3,1,1,UNACCEPTABLE - CHARRED / SPLIT HEAT SHRINK,faulty,yes,NASA-STD-8739.4 [9.8.1],1 red arrow pointing left at charred split,x1867-2497 y246-530 size 630x284
+201_p3_r1_c2.png,2.01,3,1,2,UNACCEPTABLE - CONTAMINATION,faulty,yes,"NASA-STD-8739.4 [12.2.2], [19.6.2.c.8]",3 red arrows pointing at tarnished/contaminated areas,x2513-3141 y246-530 size 628x284
+201_p3_r2_c1.png,2.01,3,2,1,UNACCEPTABLE - CRIMP BARREL CRACKS,faulty,yes,NASA-STD-8739.4 [19.6.2.c.2],1 red arrow pointing right at crack,x1867-2497 y892-1176 size 630x284
+201_p3_r2_c2.png,2.01,3,2,2,UNACCEPTABLE - CRIMP MODIFIED TO FIT,faulty,yes,"NASA-STD-8739.4 [4.3.5.a], [12.3.3], [19.6.2.c.6]","red arrows labelled A (up, bottom right) and B (right, top); two terminals shown",x2513-3141 y892-1176 size 628x284
+201_p3_r3_c1.png,2.01,3,3,1,UNACCEPTABLE - DAMAGED INSULATION,faulty,yes,NASA-STD-8739.4 [19.6.2.a.1],red arrow pointing down at top; green arrow pointing up at bottom,x1867-2497 y1536-1820 size 630x284
+201_p3_r3_c2.png,2.01,3,3,2,UNACCEPTABLE - DEFORMED CRIMP,faulty,yes,NASA-STD-8739.4 [19.6.2.c.6],1 red arrow pointing left at deformed barrel,x2513-3141 y1536-1820 size 628x284
+201_p4_r1_c1.png,2.01,4,1,1,UNACCEPTABLE - DISTURBED LAY,faulty,yes,Best Workmanship Practice,1 red arrow pointing up at disturbed strands,x157-787 y246-530 size 630x284
+201_p4_r1_c2.png,2.01,4,1,2,UNACCEPTABLE - EDGE FLASH / INSULATION WHISKERS,faulty,yes,NASA-STD-8739.4 [19.6.2.c.10],1 red arrow pointing down-left at whiskers,x803-1432 y246-530 size 629x284
+201_p4_r2_c1.png,2.01,4,2,1,UNACCEPTABLE - EXCESSIVE CONDUCTOR LENGTH,faulty,yes,Best Workmanship Practice,1 red arrow pointing up at protruding conductor,x157-787 y892-1176 size 630x284
+201_p4_r2_c2.png,2.01,4,2,2,UNACCEPTABLE - EXPOSED BASE METAL,faulty,yes,"NASA-STD-8739.4 [12.2.5], [19.6.2.c.6]",2 red arrows pointing down at exposed metal,x803-1432 y892-1176 size 629x284
+201_p4_r3_c1.png,2.01,4,3,1,UNACCEPTABLE - IMPROPER CRIMP LOCATION (INSPECTION HOLE),faulty,yes,NASA-STD-8739.4 [19.6.2.c.7],1 red arrow pointing down at inspection hole,x157-787 y1536-1820 size 630x284
+201_p4_r3_c2.png,2.01,4,3,2,UNACCEPTABLE - IMPROPER HEAT SHRINK LENGTH,faulty,yes,NASA-STD-8739.4 [9.9],1 red arrow pointing down at short heat shrink,x803-1432 y1536-1820 size 629x284
+201_p2_r1_c1.png,2.01,2,1,1,WIRE ENDS VISIBLE (LUG / OPEN BARREL CRIMPS),correct,yes,Best Workmanship Practice,1 green arrow pointing up at wire ends,x1807-2436 y246-530 size 629x284
+201_p2_r1_c2.png,2.01,2,1,2,WIRE STRANDS VISIBLE (PIN / CLOSED BARREL CRIMPS),correct,yes,NASA-STD-8739.4 [19.6.1.c.3],1 green arrow pointing left at inspection hole,x2452-3080 y246-530 size 628x284
+201_p2_r2_c1.png,2.01,2,2,1,ACCEPTABLE (MINIMUM) - WIRE ENDS VISIBLE (PIN / CLOSED BARREL CRIMPS),correct,yes,NASA-STD-8739.4 [19.6.1.c.3],1 green arrow pointing left,x1807-2436 y892-1176 size 629x284
+201_p2_r2_c2.png,2.01,2,2,2,ACCEPTABLE - HEAT SHRINK INSTALLATION,correct,yes,"NASA-STD-8739.4 [9.8.1], [9.9]",2 green arrows pointing up at heat shrink ends,x2452-3080 y892-1176 size 628x284
+201_p2_r3_c1.png,2.01,2,3,1,ACCEPTABLE - DISCOLORATION,correct,yes,Best Workmanship Practice,1 green arrow pointing down at shrink tubing,x1807-2436 y1536-1820 size 629x284
+201_p2_r3_c2.png,2.01,2,3,2,UNACCEPTABLE - BIRDCAGED STRANDS,faulty,yes,NASA-STD-8739.4 [19.6.2.c.3],1 red arrow pointing left at splayed strands,x2452-3080 y1536-1820 size 628x284
+201_p5_r1_c1.png,2.01,5,1,1,UNACCEPTABLE - INCOMPLETE CONDUCTOR CRIMP,faulty,yes,NASA-STD-8739.4 [19.6.2.c.6],"2 red arrows: one down at top, one up at bottom",x217-846 y246-530 size 629x284
+201_p5_r1_c2.png,2.01,5,1,2,UNACCEPTABLE - INCOMPLETE INSULATION CRIMP (MULTIPLE CRIMP PINS / SOCKETS),faulty,yes,NASA-STD-8739.4 [19.6.2.c.6],red arrow down at top; green arrow up at bottom,x862-1491 y246-530 size 629x284
+201_p5_r2_c1.png,2.01,5,2,1,UNACCEPTABLE - INCOMPLETE SHRINKAGE,faulty,yes,NASA-STD-8739.4 [9.8.1],1 red arrow pointing down at right end,x217-846 y892-1176 size 629x284
+201_p5_r2_c2.png,2.01,5,2,2,UNACCEPTABLE - OPAQUE HEAT SHRINK,faulty,yes,Best Workmanship Practice,1 red arrow pointing up at opaque shrink,x862-1491 y892-1176 size 629x284
+201_p5_r3_c1.png,2.01,5,3,1,UNACCEPTABLE - PEELING / FLAKING PLATING,faulty,yes,"NASA-STD-8739.4 [12.2.3], [19.6.2.c.5]",1 red arrow pointing left at plating inside barrel,x217-846 y1536-1820 size 629x284
+201_p5_r3_c2.png,2.01,5,3,2,UNACCEPTABLE - PROTRUDING STRANDS,faulty,yes,Best Workmanship Practice,1 red arrow pointing right at protruding strand,x862-1491 y1536-1820 size 629x284
+201_p6_r1_c1.png,2.01,6,1,1,UNACCEPTABLE - WIRE MODIFIED TO FIT,faulty,yes,"NASA-STD-8739.4 [4.3.5.a], [12.3.3], [19.6.2.a.2]",1 red arrow pointing up at trimmed wires,x1807-2435 y246-530 size 628x284
+201_p6_r1_c2.png,2.01,6,1,2,UNACCEPTABLE - WIRE STRANDS NOT VISIBLE (PIN / CLOSED BARREL CRIMPS),faulty,yes,NASA-STD-8739.4 [19.6.2.c.4],1 red arrow pointing down at empty inspection hole,x2451-3081 y246-530 size 630x284
+205_p1_intro.png,2.05,1,intro,1,Intro - ring lug terminals collage,,no,,"four ring lug terminals, no arrows",x217-846 y246-830 size 629x584
+205_p1_r2_c1.png,2.05,1,2,1,PREFERRED - SINGLE CRIMP INSULATED,correct,yes,NASA-STD-8739.4 [19.6.1.c],3 green arrows pointing at crimp barrel / insulation,x217-846 y892-1176 size 629x284
+205_p1_r2_c2.png,2.05,1,2,2,PREFERRED - DUAL CRIMP INSULATED,correct,yes,NASA-STD-8739.4 [19.6.1.c],3 green arrows pointing down / diagonally at crimp,x862-1491 y892-1176 size 629x284
+205_p1_r3_c1.png,2.05,1,3,1,PREFERRED - UNINSULATED,correct,yes,NASA-STD-8739.4 [19.6.1.c],3 green arrows pointing down at crimp; black dimension marker 'C' with double-headed arrow at lower left showing insulation spacing,x217-846 y1536-1820 size 629x284

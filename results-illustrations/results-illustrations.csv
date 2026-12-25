@@ -1,0 +1,4 @@
+model,dim,n,kmeans_accuracy_best_perm,adjusted_rand_index,mean_within_class_cosine,mean_between_class_cosine
+clip,512,27,0.519,-0.092,0.84,0.849
+siglip,768,27,0.704,0.138,0.855,0.851
+dinov2,768,27,0.815,0.356,0.593,0.606
